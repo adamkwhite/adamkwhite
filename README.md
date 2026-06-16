@@ -37,5 +37,5 @@ Agentic tooling, multi-agent systems, and the unglamorous plumbing that makes th
 
 ---
 
-<img src="https://adamkwhite-grs-stats.netlify.app/api?username=adamkwhite&show_icons=true&hide=stars&hide_title=true&hide_border=true&theme=graywhite&rank_icon=percentile" alt="GitHub stats" height="150">
+<img src="https://adamkwhite-grs-stats.netlify.app/api?username=adamkwhite&show_icons=true&hide=stars&hide_title=true&hide_border=true&theme=graywhite" alt="GitHub stats" height="150">
 <img src="https://adamkwhite-grs-stats.netlify.app/api/top-langs?username=adamkwhite&layout=compact&hide_title=true&hide_border=true&hide=javascript&theme=graywhite" alt="Top languages" height="150">
